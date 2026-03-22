@@ -1,0 +1,13 @@
+[package]
+name = "gds_io"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+path = "gds_io.rs"
+
+[dependencies]
+anyhow.workspace = true
+gds21.workspace = true
+laykit.workspace = true
+rlayout_core = { path = "../rlayout_core" }

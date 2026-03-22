@@ -1,0 +1,14 @@
+[package]
+name = "rlayout_app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "rlayout"
+path = "main.rs"
+
+[dependencies]
+anyhow.workspace = true
+rlayout_core = { path = "../rlayout_core" }
+gds_io = { path = "../gds_io" }
+gpui.workspace = true

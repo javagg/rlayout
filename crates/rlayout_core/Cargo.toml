@@ -1,0 +1,13 @@
+[package]
+name = "rlayout_core"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+path = "rlayout_core.rs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+rstar.workspace = true
+slotmap.workspace = true
